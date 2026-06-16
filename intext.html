@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My foffee  free only Tomorow </title>
+<link rel="shortcut icon" href=".//favicon.jog.jpg" type="image/x-icon">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f5f0e8;
+    --dark: #1a1008;
+    --brown: #3d1f0a;
+    --warm: #7b4020;
+    --gold: #c8891a;
+    --light-brown: #d4a96a;
+    --text-muted: #8a7060;
+    --card-bg: #faf6ef;
+  }
+ 
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+ 
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    overflow-x: hidden;
+  }
+ 
+  /* NAV */
+  nav {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 60px;
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #fff;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .nav-links {
+    display: flex;
+    gap: 36px;
+    list-style: none;
+  }
+  .nav-links a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: color .2s;
+  }
+  .nav-links a:hover { color: #fff; }
+  .nav-right { display: flex; align-items: center; gap: 18px; }
+  .nav-right svg { color: rgba(255,255,255,0.8); cursor: pointer; }
+ 
+  /* HERO */
+  .hero {
+    position: relative;
+    height: 520px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #1a0a04 0%, #3d1a08 50%, #5c2e10 100%);
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1400&q=80') center/cover;
+    opacity: 0.45;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 160px 60px 0;
+    max-width: 520px;
+    animation: fadeUp .8s ease both;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(200,137,26,0.25);
+    border: 1px solid rgba(200,137,26,0.4);
+    color: var(--light-brown);
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 2px;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    line-height: 1.15;
+    color: #fff;
+    margin-bottom: 28px;
+    font-weight: 700;
+  }
+  .hero h1 em { font-style: italic; color: var(--light-brown); }
+  .btn-primary {
+    display: inline-block;
+    background: var(--gold);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 14px 32px;
+    border-radius: 3px;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: background .2s, transform .2s;
+  }
+  .btn-primary:hover { background: #b07a16; transform: translateY(-1px); }
+  .btn-dark {
+    display: inline-block;
+    background: var(--dark);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 14px 32px;
+    border-radius: 3px;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: background .2s, transform .2s;
+  }
+  .btn-dark:hover { background: #2d1a08; transform: translateY(-1px); }
+ 
+  /* ICON ROW */
+  .icon-row {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 36px 60px;
+    background: var(--cream);
+    border-bottom: 1px solid rgba(0,0,0,0.07);
+  }
+  .icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    opacity: 0.75;
+    transition: opacity .2s;
+  }
+  .icon-item:hover { opacity: 1; }
+  .icon-item .icon-img {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+  }
+  .icon-item span {
+    font-size: 10px;
+ font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+ 
+  /* SECTION HEADER */
+  .section-header {
+    text-align: center;
+    padding: 60px 60px 40px;
+  }
+  .section-label {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: var(--dark);
+    font-weight: 700;
+  }
+ 
+  /* PRODUCT GRID */
+  .products-section { background: #fff; padding-bottom: 60px; }
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    padding: 0 40px;
+  }
+  .product-card {
+    background: var(--card-bg);
+    border: 1px solid rgba(0,0,0,0.07);
+    overflow: hidden;
+    transition: transform .25s, box-shadow .25s;
+    cursor: pointer;
+  }
+  .product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(61,31,10,0.14);
+    z-index: 1;
+    position: relative;
+  }
+  .product-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform .4s;
+  }
+  .product-card:hover .product-img { transform: scale(1.05); }
+  .product-info { padding: 18px 20px 20px; }
+  .product-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--brown);
+  }
+  .product-desc {
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 14px;
+  }
+  .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .product-price {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--warm);
+  }
+  .btn-order {
+    background: var(--dark);
+    color: #fff;
+    border: none;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 8px 14px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background .2s;
+  }
+  .btn-order:hover { background: var(--warm); }
+ 
+  /* DESSERT */
+  .desserts-section { background: var(--cream); padding-bottom: 60px; }
+ 
+  /* BEANS BANNER */
+  .beans-banner {
+    position: relative;
+    overflow: hidden;
+    background: #1a0a04;
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .beans-banner::before, .beans-banner::after {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 40%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.5;
+  }
+  .beans-banner::before {
+    left: 0;
+    background-image: url('https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&q=80');
+  }
+  .beans-banner::after {
+    right: 0;
+    background-image: url('https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?w=600&q=80');
+    transform: scaleX(-1);
+  }
+  .beans-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 60px 40px;
+  }
+  .beans-content .section-label { color: var(--light-brown); }
+  .beans-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #fff;
+    margin-bottom: 24px;
+    font-weight: 700;
+  }
+ 
+  /* TESTIMONIALS */
+  .testimonials-section {
+    background: #fff;
+    padding: 70px 60px;
+  }
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+  }
+  .testimonial-card {
+    background: var(--card-bg);
+    border: 1px solid rgba(0,0,0,0.07);
+    border-radius: 4px;
+    padding: 28px 26px;
+    transition: box-shadow .2s;
+  }
+  .testimonial-card:hover { box-shadow: 0 8px 30px rgba(61,31,10,0.1); }
+  .testimonial-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: var(--light-brown);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: #fff;
+    font-weight: 700;
+    font-family: 'Playfair Display', serif;
+    overflow: hidden;
+  }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; }
+  .reviewer-name {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--dark);
+  }
+  .stars { color: var(--gold); font-size: 12px; letter-spacing: 1px; }
+  .testimonial-text {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.75;
+  }
+ 
+  /* NEWSLETTER */
+  .newsletter {
+    background: var(--cream);
+    text-align: center;
+    padding: 70px 60px;
+    border-top: 1px solid rgba(0,0,0,0.07);
+  }
+  .newsletter .section-label { margin-bottom: 8px; }
+  .newsletter h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: var(--dark);
+    margin-bottom: 8px;
+  }
+  .newsletter p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 30px;
+  }
+  .newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    max-width: 440px;
+    margin: 0 auto;
+  }
+  .newsletter-form input {
+    flex: 1;
+    padding: 14px 20px;
+    border: 1.5px solid rgba(0,0,0,0.15);
+    border-right: none;
+    border-radius: 3px 0 0 3px;
+    font-family: 'Jost', sans-serif;
+    font-size: 13px;
+    background: #fff;
+    outline: none;
+    color: var(--dark);
+  }
+  .newsletter-form input:focus { border-color: var(--gold); }
+  .newsletter-form button {
+    background: var(--dark);
+    color: #fff;
+    border: none;
+    padding: 14px 24px;
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border-radius: 0 3px 3px 0;
+    cursor: pointer;
+    transition: background .2s;
+  }
+  .newsletter-form button:hover { background: var(--warm); }
+ 
+  /* FOOTER */
+  footer {
+    background: var(--dark);
+    padding: 60px 60px 30px;
+  }
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1.2fr;
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    margin-bottom: 30px;
+  }
+  .footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: #fff;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .footer-desc {
+    font-size: 12px;
+    color: rgba(255,255,255,0.45);
+    line-height: 1.8;
+  }
+  .footer-col h4 {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 16px;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li {
+    margin-bottom: 10px;
+  }
+  .footer-col ul li a {
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+    text-decoration: none;
+    transition: color .2s;
+  }
+  .footer-col ul li a:hover { color: var(--light-brown); }
+  .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .footer-copy {
+    font-size: 11px;
+    color: rgba(255,255,255,0.3);
+  }
+  .social-links { display: flex; gap: 14px; }
+  .social-links a {
+    width: 32px; height: 32px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    transition: border-color .2s, color .2s;
+  }
+  .social-links a:hover { border-color: var(--gold); color: var(--gold); }
+ 
+  /* DECORATIVE DIVIDER */
+  .divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+    padding: 10px 0 0;
+  }
+  .divider::before, .divider::after {
+    content: '';
+    flex: 1;
+    max-width: 80px;
+    height: 1px;
+    background: var(--light-brown);
+    opacity: 0.4;
+  }
+  .divider-dot { color: var(--gold); font-size: 10px; }
+ 
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+ /* --- SECURE PAYMENT MODAL SYSTEM --- */
+  .payment-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(26, 16, 8, 0.6);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+  }
+  .payment-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .payment-modal {
+    background: var(--card-bg);
+    border: 1px solid rgba(61, 31, 10, 0.15);
+    border-radius: 6px;
+    width: 100%;
+    max-width: 440px;
+    padding: 32px;
+    box-shadow: 0 20px 50px rgba(26, 16, 8, 0.25);
+    position: relative;
+    transform: translateY(-20px);
+    transition: transform 0.3s ease;
+  }
+  .payment-overlay.active .payment-modal {
+    transform: translateY(0);
+  }
+  .close-modal {
+    position: absolute;
+    top: 20px;
+    right: 22px;
+    font-size: 24px;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+  .close-modal:hover { color: var(--dark); }
+  
+  .modal-header { margin-bottom: 16px; }
+  .modal-header h3 { font-family: 'Playfair Display', serif; font-size: 22px; color: var(--brown); }
+  .modal-header p { font-size: 12px; color: var(--text-muted); }
+
+  .order-summary-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border: 1px solid rgba(0,0,0,0.06);
+    padding: 14px 18px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+  }
+  .summary-name { font-weight: 500; font-size: 14px; color: var(--dark); }
+  .summary-price { font-family: 'Playfair Display', serif; font-weight: 700; color: var(--warm); }
+
+  /* TABS SYSTEM FOR METHODS */
+  .payment-tabs {
+    display: flex;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+    gap: 4px;
+  }
+  .tab-btn {
+    flex: 1;
+    padding: 10px;
+    background: none;
+    border: none;
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+  }
+  .tab-btn.active {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+  }
+
+  .payment-method-content {
+    display: none;
+  }
+  .payment-method-content.active {
+    display: block;
+  }
+
+  /* CREDIT CARD FORM LAYOUT */
+  .checkout-form { display: flex; flex-direction: column; gap: 16px; }
+  .form-group { display: flex; flex-direction: column; gap: 6px; }
+  .form-group label { font-size: 10px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); }
+  .form-group input {
+    padding: 12px 14px;
+    border: 1px solid rgba(0,0,0,0.12);
+    border-radius: 3px;
+    font-family: 'Jost', sans-serif;
+    font-size: 13px;
+    background: #fff;
+    outline: none;
+    color: var(--dark);
+  }
+  .form-group input:focus { border-color: var(--gold); }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  
+  .btn-submit-pay {
+    background: var(--dark);
+    color: #fff;
+    border: none;
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 14px;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+    transition: background 0.2s;
+  }
+  .btn-submit-pay:hover { background: var(--warm); }
+ /* QR PAYMENT CONTAINER */
+  .qr-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: #fff;
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid rgba(0,0,0,0.05);
+  }
+  .qr-image-wrapper {
+    width: 100%;
+    max-width: 220px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.05);
+  }
+  .qr-image-wrapper img {
+    width: 100%;
+    display: block;
+  }
+  .qr-instructions {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin-bottom: 16px;
+  }
+  .qr-instructions strong {
+    color: var(--dark);
+  }
+  .qr-actions {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+  }
+  .btn-qr-secondary {
+    flex: 1;
+    background: var(--cream);
+    color: var(--brown);
+    border: 1px solid rgba(61,31,10,0.15);
+    padding: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 3px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .btn-qr-secondary:hover { background: #ebdcc7; }
+</style>
+</head>
+<body>
+ 
+<nav>
+  <div class="nav-logo">Coffee</div>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="./Navegation.html/Drink.html">​ Menu Drink</a></li>
+    <li><a href="./Navegation.html/Cake.html"> Menu Cake</a></li>
+    <li><a href="./Navegation.html/Location.html">Location </a></li>
+  
+  </ul>
+  <div class="nav-right">
+    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+  </div>
+</nav>
+ 
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">Welcome my coffee!</div>
+    <h1> Coffrr is life <em>No coffee No Happy</em></h1>
+    <a href="" class="btn-primary btn-trigger-checkout" data-item="House Signature Roast Combo" data-cost="$">Order Now</a>
+  </div>
+</section>
+
+<section class="products-section">
+  <div class="section-header">
+    <span class="section-label">Our Specialty</span>
+    <h2 class="section-title">Our Special Coffee</h2>
+    <div class="divider"><span class="divider-dot">✦</span></div>
+  </div>
+  <div class="products-grid">
+    <div class="product-card">
+      <img class="product-img" src=".//photo_2026-06-09_17-37-05.jpg" alt="Lungo Coffee">
+      <div class="product-info">
+        <div class="product-name">Aesthetic Matcha Latte Moment</div>
+        <div class="product-desc">A peaceful moment captured in a cup a rich, velvety matcha latte with delicate latte art. The perfect drink to slow down and savor the little things.</div>
+        <div class="product-footer">
+          <span class="product-price"> 4 $ </span>
+          <button class="btn-order btn-trigger-checkout" data-item="Lungo Coffee" data-cost="4$">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <img class="product-img" src=".//photo_2026-06-09_17-38-28.jpg" alt="Dalgona Coffee">
+      <div class="product-info">
+        <div class="product-name">Brown Sugar Milk Tea</div>
+        <div class="product-desc">Whipped coffee topped over chilled milk.Homemade Brown Sugar Boba Milk Tea: A Delicious Fix  Forkful Heaven.</div>
+        <div class="product-footer">
+          <span class="product-price">4 $</span>
+          <button class="btn-order btn-trigger-checkout" data-item="Dalgona Coffee" data-cost="4$">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <img class="product-img" src=".//photo_2026-06-08_20-16-39.jpg" alt="Iced Coffee">
+      <div class="product-info">
+ <div class="product-name">Hot coffee</div>
+        <div class="product-desc"> Hot Coffee milk & cream.</div>
+        <div class="product-footer">
+          <span class="product-price">5 $</span>
+          <button class="btn-order btn-trigger-checkout" data-item="Iced Coffee" data-cost="5$">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <img class="product-img" src=".//photo_2026-06-08_20-26-56.jpg" alt="Coconut Water Smoothie">
+      <div class="product-info">
+        <div class="product-name">Coconut Water Smoothie</div>
+        <div class="product-desc">Cocount milk toping & cream .</div>
+        <div class="product-footer">
+          <span class="product-price">6 $</span>
+          <button class="btn-order btn-trigger-checkout" data-item="Filter Coffee" data-cost="6$">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section class="desserts-section">
+  <div class="section-header">
+    <span class="section-label">Sweet Treats</span>
+    <h2 class="section-title">Our Special Dessert</h2>
+    <div class="divider"><span class="divider-dot">✦</span></div>
+  </div>
+  <div class="products-grid">
+    <div class="product-card">
+      <img class="product-img" src="./photo_2026-06-08_20-43-46.jpg" alt="Gulab Jamun">
+      <div class="product-info">
+        <div class="product-name">Sandwich & Wrap Recipes</div>
+        <div class="product-desc">salad hot dog bread.</div>
+        <div class="product-footer">
+          <span class="product-price">2$</span>
+          <button class="btn-order btn-trigger-checkout" data-item="Gulab Jamun" data-cost="2$">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <img class="product-img" src="./photo_2026-06-08_20-46-34.jpg" alt="Chocolate Tiramisu">
+      <div class="product-info">
+        <div class="product-name">Chocolate Banana Waffle</div>
+        <div class="product-desc">banana Chocolate cake.</div>
+        <div class="product-footer">
+          <span class="product-price">3$</span>
+          <button class="btn-order btn-trigger-checkout" data-item="Chocolate Tiramisu" data-cost="3$">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <img class="product-img" src="./photo_2026-06-08_20-55-33.jpg" alt="Churros">
+      <div class="product-info">
+        <div class="product-name">Strawberry Cake Donuts</div>
+        <div class="product-desc">Tender Pink and Made with Real Strawberries Description.</div>
+        <div class="product-footer">
+          <span class="product-price">3$</span>
+          <button class="btn-order btn-trigger-checkout" data-item="Churros" data-cost="3$">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <img class="product-img" src="./photo_2026-06-08_20-51-16.jpg" alt="Australian Lamingtons">
+      <div class="product-info">
+        <div class="product-name">Croissant</div>
+        <div class="product-desc">Belgian-style waffles Vanilla ice cream  Sliced bananas.</div>
+        <div class="product-footer">
+          <span class="product-price">3$</span>
+          <button class="btn-order btn-trigger-checkout" data-item="Lamingtons" data-cost="3$">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section class="beans-banner">
+  <div class="beans-content">
+    <span class="section-label">Premium Quality</span>
+    <h2>Check out our best<br>coffee beans</h2>
+    <a href="#" class="btn-primary btn-trigger-checkout" data-item="Premium Arabica Coffee Beans (Bag)" data-cost="$$$">Discover Products</a>
+  </div>
+</section>
+ 
+<section class="testimonials-section">
+  <div class="section-header" style="padding-top:0">
+    <span class="section-label">Come and Join</span>
+ <h2 class="section-title">Our Happy Customers</h2>
+    <div class="divider"><span class="divider-dot">✦</span></div>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="testimonial-top">
+        <div class="avatar" style="background:#c8891a;">M</div>
+        <div>
+          <div class="reviewer-name">Mr Meng </div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p class="testimonial-text">I've been visiting this café for over two years and the quality has never wavered. The Dalgona  coffee is a bsolutely exceptional — perfectly balanced and rich.</p>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-top">
+        <div class="avatar" style="background:#7b4020;">U</div>
+        <div>
+          <div class="reviewer-name">Mr Uttara</div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p class="testimonial-text">I've been ordering beans from you for five years. First-class quality, and the customer service is genuinely wonderful. It makes my mornings every single day.</p>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-top">
+        <div class="avatar" style="background:#3d1f0a;">N</div>
+        <div>
+          <div class="reviewer-name">Mr Nan</div>
+          <div class="stars">★★★★☆</div>
+        </div>
+      </div>
+      <p class="testimonial-text">The  Hot Coffee milk & cream here is warm and inviting. I love bringing my book and spending an afternoon with a dalgona coffee and a slice of their tiramisu. Pure bliss.</p>
+    </div>
+  </div>
+</section>
+ 
+<section class="newsletter">
+  <span class="section-label">Stay Connected</span>
+  <h2>On the Sunday always discound 20% !</h2>
+  <p>Subscribe to our newsletter and get access to exclusive offers and updates.</p>
+  <div class="newsletter-form">
+    <input type="email" placeholder="Enter your email address...">
+    <button>Subscribe</button>
+  </div>
+</section>
+ 
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">Coffee</div>
+      <p class="footer-desc">We serve the richest coffee in the city, crafted from the finest beans sourced from around the world. Every cup is a story.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Privacy</h4>
+      <ul>
+        <li><a href="">Privacy Policy</a></li>
+        <li><a href="">Cookie Policy</a></li>
+        <li><a href="">Terms of Use</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="">Hot Coffee</a></li>
+        <li><a href="">Cold Brew</a></li>
+        <li><a href="">Pastries</a></li>
+        <li><a href="">Coffee Beans</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>About Us</h4>
+      <ul>
+        <li><a href="">Our Story</a></li>
+        <li><a href="">Team</a></li>
+        <li><a href="">Careers</a></li>
+        <li><a href="">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Social Media</h4>
+      <div class="social-links" style="margin-top:4px">
+        <a href="">𝕏</a>
+        <a href="">f</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 Coffee is Life . </span>
+    <span class="footer-copy">Made By me Mr SOMENG</span>
+  </div>
+</footer>
+
+<div class="payment-overlay" id="checkoutOverlay">
+  <div class="payment-modal">
+    <span class="close-modal" id="closeModal"> &times;</span>
+    <div class="modal-header">
+      <h3>Secure Checkout</h3>
+      <p>Complete your purchase securely below</p>
+    </div>
+    
+    <div class="order-summary-box">
+      <span class="summary-name" id="selectedItemName">Coffee Product</span>
+      <span class="summary-price" id="selectedItemPrice">$ 00</span>
+    </div>
+ <!-- Payment Choice Tabs -->
+    <div class="payment-tabs">
+      <button class="tab-btn active" data-target="cardMethod">Credit Card</button>
+      <button class="tab-btn" data-target="qrMethod">ABA' PAY QR</button>
+    </div>
+
+    <!-- Method 1: Credit Card -->
+    <div class="payment-method-content active" id="cardMethod">
+      <form class="checkout-form" id="paymentForm">
+        <div class="form-group">
+          <label>Name on Card</label>
+          <input type="text" placeholder=" please in put you priice here" required>
+        </div>
+        <div class="form-group">
+          <label>Card Number</label>
+          <input type="text" pattern="[0-9\s]{13,19}" placeholder="0000000" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Expiration</label>
+            <input type="text" placeholder="MM/YY" maxlength="5" required>
+          </div>
+          <div class="form-group">
+            <label>CVV</label>
+            <input type="password" maxlength="3" placeholder="####" required>
+          </div>
+        </div>
+        <button type="submit" class="btn-submit-pay">Process Card Payment</button>
+      </form>
+    </div>
+
+    <!-- Method 2: ABA QR Code -->
+    <div class="payment-method-content" id="qrMethod">
+      <div class="qr-container">
+        <div class="qr-image-wrapper">
+          <!-- Integrated your specific ABA PAY KHQR Code below -->
+          <img src=".//image.html/photo_2026-06-03_20-24-18.jpg" alt="ABA PAY QR Code">
+        </div>
+        <p class="qr-instructions">
+          Scan this QR code using your <strong>ABA Mobile app</strong> to instantly process the payment under account name <strong>SORN SOMENG</strong>.
+        </p>
+        <div class="qr-actions">
+          <button type="button" class="btn-qr-secondary" id="checkPaymentBtn">I have Paid</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  const overlay = document.getElementById('checkoutOverlay');
+  const closeBtn = document.getElementById('closeModal');
+  const summaryName = document.getElementById('selectedItemName');
+  const summaryPrice = document.getElementById('selectedItemPrice');
+  const paymentForm = document.getElementById('paymentForm');
+  const checkPaymentBtn = document.getElementById('checkPaymentBtn');
+
+  // Tab switching logic
+  const tabButtons = document.querySelectorAll('.tab-btn');
+  const tabContents = document.querySelectorAll('.payment-method-content');
+
+  tabButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabButtons.forEach(b => b.classList.remove('active'));
+      tabContents.forEach(c => c.classList.remove('active'));
+
+      btn.classList.add('active');
+      document.getElementById(btn.getAttribute('data-target')).classList.add('active');
+    });
+  });
+
+  // Intercept click actions on all relevant purchase options
+  document.querySelectorAll('.btn-trigger-checkout').forEach(trigger => {
+    trigger.addEventListener('click', (event) => {
+      event.preventDefault(); // Stop hash links from leaping up the window view
+      
+  
+      const itemName = trigger.getAttribute('data-item');
+      const itemPrice = trigger.getAttribute('data-cost');
+      
+      
+      summaryName.textContent = itemName;
+      summaryPrice.textContent = itemPrice;
+      
+      
+      tabButtons[0].click();
+
+      // Reveal interface overlay seamlessly
+      overlay.classList.add('active');
+    });
+  });
+
+  // Safe window dismiss handlers
+  closeBtn.addEventListener('click', () => {
+    overlay.classList.remove('active');
+  });
+
+  overlay.addEventListener('click', (event) => {
+    if (event.target === overlay) {
+      overlay.classList.remove('active');
+    }
+  });
+ // Credit card form submit event interceptor
+  paymentForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    alert('Success! Payment for your ${summaryName.textContent} has been verified.');
+    overlay.classList.remove('active');
+    paymentForm.reset();
+  });
+
+  // ABA QR verification simulation handler
+  checkPaymentBtn.addEventListener('click', () => {
+    alert('Thank you! We are verifying your ABA transaction for ${summaryName.textContent}. Your order will begin preparing shortly!');
+    overlay.classList.remove('active');
+  });
+</script>
+ 
+</body>
+</html>

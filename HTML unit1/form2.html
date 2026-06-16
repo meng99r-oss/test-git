@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+</head>
+<body>
+    
+    <form name="frmUser" action="process_data.php" method="POST" enctype="multipart/form-data">
+        <fieldset><legend>Student Information</legend>
+        <label for="firstname">First Name:</label>
+        <input type="text" name="firstname" id="firstname" value="" placeholder="ឈ្មោះរបស់អ្នក"><br>
+        <label for="lastname">Last Name:</label>
+        <input type="text" name="lastname" id="lastname" value="" placeholder="ត្រកូល"><br>
+        Gender:<br>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" name="gender" id="female" value="female" checked>
+        <label for="female">Female</label><br>
+        <input type="radio" name="gender" id="lgbt" value="LGBT">
+        <label for="lgbt">LGBT</label><br>
+        <input type="radio" name="gender" id="other" value="other">
+        <label for="other">Other</label><br>
+  ]     Province:
+        <select name="province" id="province">
+            <option value="Phnom Penh">Phnom Penh</option>
+            <option value="Kandal">Kandal</option>
+            <option value="Pursat" selected>Pursat</option>
+            <option value="Kep">Kep</option>
+        </select><br>
+        Select your course for second semester:<br>
+        <input type="checkbox" name="html" id="html" value="HTML" checked><label for="html">HTML</label><br>
+        <input type="checkbox" name="css" id="css" value="CSS"><label for="css">CSS</label><br>
+        <input type="checkbox" name="javascript" id="javascript" value="Java Script" checked><label for="javascript">Java Script</label><br>
+        <input type="checkbox"><label for="">World History</label><br>
+        <input type="checkbox" name="" id="" value=""><label for="">C++ Programming</label><br><br>
+        <textarea name="feedback" id="feedback" placeholder="Enter your feedback" rows="15" cols="40" disabled></textarea><br>
+        <input type="submit" value="បញ្ជូន" style="background-color: blue; color: white; text-decoration: underline;">
+        <input type="button" value="Enable Feedback" onclick="enableFeed();">
+        <input type="hidden" name="status" id="status" value="on">
+    </fieldset>
+    </form>
+<script>
+    function enableFeed(){
+        document.getElementById("feedback").disabled=false;
+    }
+    
+</script>
+</body>
+</html>
